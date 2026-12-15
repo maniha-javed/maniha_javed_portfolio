@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" fill="none" role="img" aria-label="Profile image placeholder for Maniha Javed">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="400" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D223D"/>
+      <stop offset="100%" stop-color="#071629"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#38BDF8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#071629" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentStroke" x1="80" y1="60" x2="320" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <pattern id="gridPattern" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#38BDF8" fill-opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <rect width="400" height="440" rx="24" fill="url(#bgGrad)"/>
+  <rect width="400" height="440" rx="24" fill="url(#gridPattern)"/>
+  <rect width="400" height="440" rx="24" fill="url(#glowBlue)"/>
+
+  <!-- Decorative analytics ring -->
+  <circle cx="200" cy="175" r="96" stroke="url(#accentStroke)" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <circle cx="200" cy="175" r="78" fill="#0D223D" fill-opacity="0.85" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <!-- Minimalist professional avatar silhouette -->
+  <circle cx="200" cy="152" r="28" fill="#17345A" stroke="#38BDF8" stroke-width="2"/>
+  <path d="M148 232C153 203 174 190 200 190C226 190 247 203 252 232" fill="#17345A" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Subtle data nodes -->
+  <circle cx="114" cy="130" r="4" fill="#38BDF8"/>
+  <circle cx="290" cy="155" r="3" fill="#3B82F6"/>
+  <circle cx="268" cy="246" r="4" fill="#38BDF8" fill-opacity="0.7"/>
+
+  <!-- Replaceable placeholder badge -->
+  <rect x="64" y="302" width="272" height="86" rx="14" fill="#071629" fill-opacity="0.82" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="200" y="336" text-anchor="middle" fill="#F8FAFC" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" letter-spacing="0.4">Maniha Javed</text>
+  <text x="200" y="360" text-anchor="middle" fill="#38BDF8" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="500">Profile Photo Placeholder</text>
+  <text x="200" y="378" text-anchor="middle" fill="#A9B7C9" font-family="monospace" font-size="10.5">Replace assets/images/profile-placeholder.svg</text>
+</svg>

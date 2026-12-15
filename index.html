@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Maniha Javed — Aspiring Data Analyst & Computer Science student turning raw data into meaningful insights using Python, SQL, Pandas, and Machine Learning.">
+  <meta name="keywords" content="Maniha Javed, Data Analyst, Portfolio, Python, SQL, Pandas, NumPy, Exploratory Data Analysis, Machine Learning, University of Sahiwal">
+  <meta name="author" content="Maniha Javed">
+  <meta name="theme-color" content="#071629">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Maniha Javed | Data Analyst Portfolio">
+  <meta property="og:description" content="Data Analyst | Turning Data Into Meaningful Insights. Explore projects in Python, EDA, and Machine Learning.">
+
+  <title>Maniha Javed | Data Analyst Portfolio</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Ambient Background Layer -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-grid"></div>
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-orb orb-3"></div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-container container" aria-label="Primary navigation">
+      <a href="#home" class="brand-logo" aria-label="Maniha Javed Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <rect x="2" y="13" width="4" height="8" rx="1.2" fill="currentColor" opacity="0.65"/>
+            <rect x="9.5" y="8" width="4" height="13" rx="1.2" fill="currentColor" opacity="0.85"/>
+            <rect x="17" y="3" width="4" height="18" rx="1.2" fill="#38BDF8"/>
+          </svg>
+        </span>
+        <span class="brand-text">Maniha <span>Javed</span></span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <button
+        type="button"
+        class="hamburger-btn"
+        id="hamburger-btn"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link" data-section="home">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link" data-section="about">About</a></li>
+        <li><a href="#education" class="mobile-nav-link" data-section="education">Education</a></li>
+        <li><a href="#skills" class="mobile-nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="mobile-nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#contact" class="mobile-nav-link" data-section="contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. Home / Hero Section -->
+    <section id="home" class="hero-section section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>BSCS Student &bull; Aspiring Data Analyst</span>
+          </div>
+
+          <h1 class="hero-title">Hi, I'm <span class="gradient-text">Maniha Javed</span></h1>
+          <p class="hero-subtitle">Data Analyst | Turning Data Into Meaningful Insights</p>
+          <p class="hero-description">
+            I am an aspiring Data Analyst passionate about exploring data, discovering patterns,
+            and transforming raw information into meaningful insights that support smarter decisions.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore My Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/>
+                <path d="m12 5 7 7-7 7"/>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <span class="socials-label">Connect:</span>
+            <div class="social-icon-group">
+              <a
+                href="#contact"
+                class="social-icon-btn"
+                data-social="github"
+                aria-label="GitHub profile"
+                title="GitHub Profile"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/>
+                </svg>
+              </a>
+              <a
+                href="#contact"
+                class="social-icon-btn"
+                data-social="linkedin"
+                aria-label="LinkedIn profile"
+                title="LinkedIn Profile"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Analytics Dashboard Illustration & Floating Elements -->
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="dashboard-card glass-card">
+            <div class="dashboard-header">
+              <div class="window-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="dashboard-title-mono">insight_pipeline.ipynb</span>
+              <span class="dashboard-badge">EDA &bull; ML</span>
+            </div>
+
+            <div class="dashboard-metrics">
+              <div class="metric-tile">
+                <span class="metric-label">Core Stack</span>
+                <span class="metric-value">Python / SQL</span>
+                <span class="metric-trend positive">Pandas &bull; NumPy</span>
+              </div>
+              <div class="metric-tile">
+                <span class="metric-label">Focus Area</span>
+                <span class="metric-value">Pattern Discovery</span>
+                <span class="metric-trend cyan">Clean &rarr; Visualize</span>
+              </div>
+            </div>
+
+            <!-- Interactive SVG Analytics Chart -->
+            <div class="chart-panel">
+              <div class="chart-panel-header">
+                <span>Exploratory Trend &amp; Model Signal</span>
+                <span class="chart-legend">
+                  <i class="legend-dot blue"></i> Insights
+                  <i class="legend-dot cyan"></i> Accuracy
+                </span>
+              </div>
+              <svg class="analytics-svg" viewBox="0 0 380 155" fill="none">
+                <defs>
+                  <linearGradient id="areaFill" x1="0" y1="0" x2="0" y2="155" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34"/>
+                    <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+                  </linearGradient>
+                  <linearGradient id="lineStroke" x1="0" y1="0" x2="380" y2="0" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#3B82F6"/>
+                    <stop offset="100%" stop-color="#38BDF8"/>
+                  </linearGradient>
+                </defs>
+                <!-- Grid Lines -->
+                <line x1="12" y1="30" x2="368" y2="30" stroke="#A9B7C9" stroke-opacity="0.12" stroke-dasharray="4 4"/>
+                <line x1="12" y1="70" x2="368" y2="70" stroke="#A9B7C9" stroke-opacity="0.12" stroke-dasharray="4 4"/>
+                <line x1="12" y1="110" x2="368" y2="110" stroke="#A9B7C9" stroke-opacity="0.12" stroke-dasharray="4 4"/>
+                <!-- Background Bars -->
+                <rect x="26" y="96" width="16" height="44" rx="4" fill="#3B82F6" fill-opacity="0.22"/>
+                <rect x="76" y="80" width="16" height="60" rx="4" fill="#3B82F6" fill-opacity="0.28"/>
+                <rect x="126" y="86" width="16" height="54" rx="4" fill="#3B82F6" fill-opacity="0.25"/>
+                <rect x="176" y="60" width="16" height="80" rx="4" fill="#3B82F6" fill-opacity="0.32"/>
+                <rect x="226" y="48" width="16" height="92" rx="4" fill="#38BDF8" fill-opacity="0.28"/>
+                <rect x="276" y="36" width="16" height="104" rx="4" fill="#38BDF8" fill-opacity="0.34"/>
+                <rect x="326" y="24" width="16" height="116" rx="4" fill="#38BDF8" fill-opacity="0.42"/>
+                <!-- Area & Trend Line -->
+                <path d="M24 114 C64 108, 84 82, 134 88 C178 93, 198 54, 234 52 C276 50, 304 34, 356 22 L356 140 L24 140 Z" fill="url(#areaFill)"/>
+                <path class="chart-line-animated" d="M24 114 C64 108, 84 82, 134 88 C178 93, 198 54, 234 52 C276 50, 304 34, 356 22" stroke="url(#lineStroke)" stroke-width="3" stroke-linecap="round"/>
+                <!-- Data Nodes -->
+                <circle cx="84" cy="92" r="4" fill="#071629" stroke="#3B82F6" stroke-width="2.5"/>
+                <circle cx="184" cy="70" r="4" fill="#071629" stroke="#3B82F6" stroke-width="2.5"/>
+                <circle cx="284" cy="41" r="4.5" fill="#071629" stroke="#38BDF8" stroke-width="2.5"/>
+                <circle cx="356" cy="22" r="5" fill="#38BDF8"/>
+              </svg>
+            </div>
+
+            <div class="dashboard-footer-code">
+              <code>df.dropna().groupby(<span class="code-str">"insights"</span>).agg(<span class="code-str">"mean"</span>)</code>
+            </div>
+          </div>
+
+          <!-- Floating Data Visualization Widgets -->
+          <div class="floating-widget widget-top glass-card">
+            <div class="widget-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3v18h18"/>
+                <path d="m19 9-5 5-4-4-3 3"/>
+              </svg>
+            </div>
+            <div>
+              <span class="widget-kicker">Workflow</span>
+              <strong class="widget-val">Clean &rarr; EDA &rarr; Model</strong>
+            </div>
+          </div>
+
+          <div class="floating-widget widget-bottom glass-card">
+            <div class="mini-ring">
+              <svg width="36" height="36" viewBox="0 0 36 36">
+                <circle cx="18" cy="18" r="14" fill="none" stroke="rgba(56, 189, 248, 0.2)" stroke-width="3.5"/>
+                <circle cx="18" cy="18" r="14" fill="none" stroke="#38BDF8" stroke-width="3.5" stroke-dasharray="72 100" stroke-linecap="round" transform="rotate(-90 18 18)"/>
+              </svg>
+            </div>
+            <div>
+              <span class="widget-kicker">Data Toolkit</span>
+              <strong class="widget-val">Pandas &bull; Scikit-learn</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About Me Section -->
+    <section id="about" class="about-section section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">01 &bull; Introduction</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <!-- Profile Image Placeholder (easily replaceable in assets/images/) -->
+          <div class="about-image-wrap reveal">
+            <div class="profile-frame glass-card">
+              <!-- To replace with your photo, swap src="assets/images/profile-placeholder.svg" with your photo path (e.g., assets/images/maniha-profile.jpg) -->
+              <img
+                src="assets/images/profile-placeholder.svg"
+                alt="Profile placeholder for Maniha Javed"
+                class="profile-image"
+                width="400"
+                height="440"
+                loading="lazy"
+              >
+              <div class="profile-caption">
+                <span class="caption-dot" aria-hidden="true"></span>
+                <span>Computer Science &amp; Data Analytics</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content glass-card reveal">
+            <p class="about-lead">
+              I am a Computer Science student with a growing passion for Data Analytics, Python, and problem-solving.
+              I enjoy working with data, analyzing information, and developing practical projects to strengthen my technical skills.
+              My goal is to continuously learn and build solutions that turn complex data into clear insights.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <div class="highlight-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                    <path d="M3 5v14a9 3 0 0 0 18 0V5"/>
+                    <path d="M3 12a9 3 0 0 0 18 0"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Structured Exploration</h3>
+                  <p>Cleaning messy datasets, checking distributions, and uncovering actionable patterns with Python &amp; SQL.</p>
+                </div>
+              </div>
+
+              <div class="highlight-item">
+                <div class="highlight-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 20V10"/>
+                    <path d="M18 20V4"/>
+                    <path d="M6 20v-4"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Clear Visual Storytelling</h3>
+                  <p>Translating analytical findings into clear charts, metrics, and models that support smarter decisions.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-cta">
+              <a href="#projects" class="btn btn-secondary btn-sm">See My Work</a>
+              <a href="#contact" class="text-link">Get in touch &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Education Section -->
+    <section id="education" class="education-section section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">02 &bull; Academic Background</span>
+          <h2 class="section-title">Education</h2>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-pulse"></span>
+            </div>
+
+            <div class="timeline-card glass-card">
+              <div class="timeline-top">
+                <span class="status-pill">
+                  <span class="status-dot" aria-hidden="true"></span>
+                  Currently Studying
+                </span>
+                <span class="degree-code">BSCS</span>
+              </div>
+
+              <h3 class="timeline-degree">Bachelor's Degree in Computer Science (BSCS)</h3>
+              <p class="timeline-institution">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                </svg>
+                <span>University of Sahiwal</span>
+              </p>
+
+              <p class="timeline-summary">
+                Building a strong foundation in computer science, programming logic, database management,
+                and applied data analytics through coursework and hands-on analytical projects.
+              </p>
+
+              <ul class="timeline-tags" aria-label="Relevant academic areas">
+                <li>Computer Science Fundamentals</li>
+                <li>Database Systems &amp; SQL</li>
+                <li>Python &amp; Problem Solving</li>
+                <li>Data Analytics &amp; ML Basics</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Skills Section -->
+    <section id="skills" class="skills-section section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">03 &bull; Technical Competencies</span>
+          <h2 class="section-title">Skills &amp; Toolkit</h2>
+          <p class="section-subtitle">
+            Core languages, analytical libraries, and workflow tools I actively use to clean, analyze, and visualize data.
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter skills by category">
+          <button type="button" class="filter-btn active" data-skill-filter="all" role="tab" aria-selected="true">All Skills</button>
+          <button type="button" class="filter-btn" data-skill-filter="Programming" role="tab" aria-selected="false">Programming</button>
+          <button type="button" class="filter-btn" data-skill-filter="Data Analysis" role="tab" aria-selected="false">Data Analysis</button>
+          <button type="button" class="filter-btn" data-skill-filter="Tools" role="tab" aria-selected="false">Tools</button>
+        </div>
+
+        <!-- Populated dynamically from js/data.js for easy maintenance -->
+        <div id="skills-container" class="skills-categories"></div>
+      </div>
+    </section>
+
+    <!-- 5. Projects Section -->
+    <section id="projects" class="projects-section section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">04 &bull; Featured Work</span>
+          <h2 class="section-title">Projects</h2>
+          <p class="section-subtitle">
+            Practical data analytics and machine learning projects showcasing data cleaning, exploratory analysis, and predictive modeling.
+          </p>
+        </div>
+
+        <!-- Populated dynamically from js/data.js for easy image/link replacement -->
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- 6. Contact Section -->
+    <section id="contact" class="contact-section section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">05 &bull; Get In Touch</span>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="section-subtitle">
+            Have a project, opportunity, or collaboration in mind? Feel free to reach out!
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Direct Contact Channels -->
+          <div class="contact-info glass-card reveal">
+            <h3>Direct Channels</h3>
+            <p class="contact-info-note">
+              Open to data analyst internships, collaborative analytics projects, and learning opportunities.
+            </p>
+
+            <div class="contact-channel-list">
+              <div class="contact-channel">
+                <div class="channel-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2"/>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                  </svg>
+                </div>
+                <div class="channel-body">
+                  <span class="channel-label">Email</span>
+                  <a href="#contact" class="channel-link" data-contact-type="email" id="contact-email-link">
+                    [ADD YOUR EMAIL]
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-channel">
+                <div class="channel-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/>
+                  </svg>
+                </div>
+                <div class="channel-body">
+                  <span class="channel-label">GitHub</span>
+                  <a href="#contact" class="channel-link" data-contact-type="github" id="contact-github-link">
+                    [ADD GITHUB PROFILE LINK]
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-channel">
+                <div class="channel-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+                  </svg>
+                </div>
+                <div class="channel-body">
+                  <span class="channel-label">LinkedIn</span>
+                  <a href="#contact" class="channel-link" data-contact-type="linkedin" id="contact-linkedin-link">
+                    [ADD LINKEDIN PROFILE LINK]
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Contact Form -->
+          <form class="contact-form glass-card reveal" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Name</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  placeholder="Your full name"
+                  autocomplete="name"
+                  required
+                >
+                <span class="field-error" id="error-name" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email">Email</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                >
+                <span class="field-error" id="error-email" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="5"
+                placeholder="Tell me about your project, internship, or collaboration idea..."
+                required
+              ></textarea>
+              <span class="field-error" id="error-message" aria-live="polite"></span>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" id="submit-btn">
+                <span>Send Message</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m22 2-7 20-4-9-9-4Z"/>
+                  <path d="M22 2 11 13"/>
+                </svg>
+              </button>
+            </div>
+
+            <div class="form-feedback" id="form-feedback" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-credit">Designed &amp; Built by Maniha Javed</p>
+        <p class="footer-tagline">Data Analyst Portfolio &bull; Turning Data Into Meaningful Insights</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-socials">
+        <a href="#contact" class="social-icon-btn" data-social="github" aria-label="GitHub profile" title="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/>
+          </svg>
+        </a>
+        <a href="#contact" class="social-icon-btn" data-social="linkedin" aria-label="LinkedIn profile" title="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification for Placeholder Links & Interactive Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
